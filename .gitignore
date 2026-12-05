@@ -8,9 +8,6 @@
 *.p
 *.autosave
 
-# Generated plots in standalone exercises (reproducible by running scripts)
-01_orbital_maneuvers/*.png
-
 # OS & editor files
 .DS_Store
 Thumbs.db
