@@ -102,27 +102,27 @@ Eleven self-contained scripts covering foundational orbital mechanics, staging o
 
 | `ex01` — JWST Visibility & Skyplot | `ex02` — COE & Kepler 3D Orbits |
 | :---: | :---: |
-| ![JWST Visibility Skyplot](01_orbital_maneuvers/ex01_jwst_visibility_skyplot.png) | ![COE and Kepler Orbits](01_orbital_maneuvers/ex02_coe_and_kepler_orbits.png) |
+| ![JWST Visibility Skyplot](01_orbital_maneuvers/ex01_time_and_topocentric_tracking/ex01_jwst_visibility_skyplot.png) | ![COE and Kepler Orbits](01_orbital_maneuvers/ex02_state_vector_coe_conversion/ex02_coe_and_kepler_orbits.png) |
 
 | `ex03` — Conic Trajectory Families | `ex04` — $J_2$ Secular Drift (27 Days) |
 | :---: | :---: |
-| ![Conic Trajectories](01_orbital_maneuvers/ex03_conic_trajectories.png) | ![J2 Secular Drift](01_orbital_maneuvers/ex04_j2_secular_drift.png) |
+| ![Conic Trajectories](01_orbital_maneuvers/ex03_conic_orbits_analysis/ex03_conic_trajectories.png) | ![J2 Secular Drift](01_orbital_maneuvers/ex04_j2_secular_perturbations/ex04_j2_secular_drift.png) |
 
 | `ex05` — Cislunar Hohmann vs. Bi-Elliptic | `ex06` — Plane Change & Propellant Budget |
 | :---: | :---: |
-| ![Hohmann vs Bi-Elliptic](01_orbital_maneuvers/ex05_hohmann_vs_bielliptic.png) | ![Plane Change Budget](01_orbital_maneuvers/ex06_plane_change_budget.png) |
+| ![Hohmann vs Bi-Elliptic](01_orbital_maneuvers/ex05_hohmann_vs_bielliptic/ex05_hohmann_vs_bielliptic.png) | ![Plane Change Budget](01_orbital_maneuvers/ex06_plane_change_and_propellant_budget/ex06_plane_change_budget.png) |
 
 | `ex07` — Lambert 3D Transfer Arc | `ex08` — ISS Phasing Rendezvous Trade-Off |
 | :---: | :---: |
-| ![Lambert Transfer 3D](01_orbital_maneuvers/ex07_lambert_transfer_3d.png) | ![Phasing Rendezvous](01_orbital_maneuvers/ex08_phasing_rendezvous_tradeoff.png) |
+| ![Lambert Transfer 3D](01_orbital_maneuvers/ex07_lambert_universal_variables/ex07_lambert_transfer_3d.png) | ![Phasing Rendezvous](01_orbital_maneuvers/ex08_orbital_phasing_rendezvous/ex08_phasing_rendezvous_tradeoff.png) |
 
 | `ex09` — Multistage Rocket Sizing (GLOW) | `ex10` — 2-Stage Split & 3-Stage Savings |
 | :---: | :---: |
-| ![Multistage Rocket Sizing](01_orbital_maneuvers/ex09_multistage_rocket_sizing.png) | ![Stage Propellant Optimization](01_orbital_maneuvers/ex10_stage_propellant_optimization.png) |
+| ![Multistage Rocket Sizing](01_orbital_maneuvers/ex09_multistage_rocket_sizing/ex09_multistage_rocket_sizing.png) | ![Stage Propellant Optimization](01_orbital_maneuvers/ex10_stage_propellant_optimization/ex10_stage_propellant_optimization.png) |
 
 | `ex11` — Pure Pursuit Guidance & Load Factor |
 | :---: |
-| ![Pure Pursuit Guidance](01_orbital_maneuvers/ex11_pure_pursuit_guidance.png) |
+| ![Pure Pursuit Guidance](01_orbital_maneuvers/ex11_pure_pursuit_guidance/ex11_pure_pursuit_guidance.png) |
 
 ---
 
